@@ -1,0 +1,16 @@
+{
+  "min_delay_s": 2.0,
+  "max_delay_s": 4.0,
+  "max_retries": 3,
+  "backoff_base_s": 5.0,
+  "timeout_s": 20.0,
+  "detail_sample": "auto",
+  "detail_sample_max": 100,
+  "detail_delay_s": 2.0,
+  "double_pass": "auto",
+  "double_pass_auto_rows": 2000,
+  "max_pages": 5000,
+  "output_dir": "output",
+  "raw_dir": "raw",
+  "label": ""
+}

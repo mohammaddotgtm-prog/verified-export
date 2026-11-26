@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verified-export"
+version = "0.1.0"
+description = "All-or-nothing extraction of paginated tabular data, with layered verification"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+verified-export = "verified_export.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["verified_export*"]
